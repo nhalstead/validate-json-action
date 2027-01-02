@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.14](https://github.com/nhalstead/validate-json-action/compare/v0.1.13...v0.1.14) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.14 ([#41](https://github.com/nhalstead/validate-json-action/issues/41)) ([0704818](https://github.com/nhalstead/validate-json-action/commit/0704818b5fd2a4f41c45084671214d31311004c0))
+* **deps:** bump glob from 14.0.6 to 15.0.14 ([#40](https://github.com/nhalstead/validate-json-action/issues/40)) ([0296af9](https://github.com/nhalstead/validate-json-action/commit/0296af9970e8fcaed83e2a1b607f177069895885))
+* **deps:** bump js-yaml from 3.15.2 to 3.16.1 ([#43](https://github.com/nhalstead/validate-json-action/issues/43)) ([d8f17b7](https://github.com/nhalstead/validate-json-action/commit/d8f17b7eb51fe23247389026a333c023abc55598))
+
 ## [0.1.13](https://github.com/nhalstead/validate-json-action/compare/v0.1.12...v0.1.13) (2026-12-30)
 
 
